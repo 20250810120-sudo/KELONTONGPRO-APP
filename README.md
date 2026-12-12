@@ -49,10 +49,10 @@ Jika port MySQL Anda 3307, ganti `3306` pada `db.url`.
 | Data tidak bisa dihapus | Data sudah dipakai (misalnya barang pernah terjual). Ini disengaja. |
 
 ## Checklist uji
-- [ ] Login benar dan salah
-- [ ] Tambah, ubah, hapus, cari barang
-- [ ] Tambah, ubah, hapus kategori dan pelanggan
-- [ ] Transaksi: stok berkurang, muncul di riwayat dan laporan
-- [ ] Jumlah melebihi stok ditolak
+- [✓] Login benar dan salah
+- [✓ ] Tambah, ubah, hapus, cari barang
+- [✓] Tambah, ubah, hapus kategori dan pelanggan
+- [✓] Transaksi: stok berkurang, muncul di riwayat dan laporan
+- [✓] Jumlah melebihi stok ditolak
 
 Catatan: mengimpor ulang file SQL akan menghapus semua data dan mengisinya dengan data contoh lagi.
